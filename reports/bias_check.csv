@@ -1,0 +1,28 @@
+feature,group,ads,fake_ads,false_positive_rate,recall
+required_experience,Associate,431,10,0.0,0.9
+required_experience,Director,92,2,0.0,1.0
+required_experience,Entry level,452,24,0.004672897196261682,0.75
+required_experience,Internship,85,0,0.0,
+required_experience,Mid-Senior level,746,24,0.0,0.9166666666666666
+required_experience,Not Applicable,191,10,0.0,0.5
+required_experience,Unknown,1116,69,0.0038204393505253103,0.7971014492753623
+employment_type,Contract,166,7,0.006289308176100629,0.5714285714285714
+employment_type,Full-time,2131,90,0.0,0.8
+employment_type,Part-time,152,13,0.007194244604316547,0.8461538461538461
+employment_type,Unknown,598,30,0.007042253521126761,0.8333333333333334
+industry,Computer Software,265,2,0.0,1.0
+industry,Financial Services,138,7,0.0,0.8571428571428571
+industry,Hospital & Health Care,104,11,0.0,0.9090909090909091
+industry,Information Technology and Services,303,6,0.0,0.5
+industry,Internet,226,0,0.0,
+industry,Marketing and Advertising,159,4,0.0,0.75
+industry,Oil & Energy,65,25,0.0,0.88
+industry,Telecommunications,63,5,0.0,0.8
+industry,Unknown,845,40,0.004968944099378882,0.825
+country,CA,95,5,0.0,0.6
+country,DE,75,0,0.0,
+country,GB,447,3,0.0022522522522522522,1.0
+country,GR,183,0,0.0,
+country,NZ,65,0,0.0,
+country,US,1769,117,0.0018159806295399517,0.7948717948717948
+country,Unknown,57,3,0.0,0.3333333333333333
